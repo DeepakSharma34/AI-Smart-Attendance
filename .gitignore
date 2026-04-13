@@ -1,0 +1,11 @@
+# Ignore the student images
+student_db/
+
+# Ignore the AI's temporary memory
+*.pkl
+
+# Ignore the webcam snapshots
+temp.jpg
+
+# Ignore the database file (optional, if you want a clean start)
+attendance.db
