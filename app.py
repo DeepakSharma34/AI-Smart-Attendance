@@ -63,7 +63,6 @@ if img_file:
 if st.button("Show Attendance Log"):
     try:
         conn = sqlite3.connect('attendance.db')
-        # We use ORDER BY time DESC so the newest attendance shows at the top
         df = pd.read_sql_query("SELECT * FROM logs ORDER BY time DESC", conn)
         conn.close()
 
